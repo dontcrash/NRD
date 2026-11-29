@@ -1,4 +1,3 @@
-one.auto
 cnic-monitoring.auto
 cnic-probe-aws-asia-tokyo-live-1794875101.auto
 cnic-probe-aws-asia-tokyo-live-1794875701.auto
@@ -28,6 +27,7 @@ cnic-probe-aws-oceania-sydney-live-1794876001.auto
 cnic-probe-aws-oceania-sydney-live-1794957901.auto
 cnic-probe-aws-oceania-sydney-live-1794961802.auto
 live.auto
+one.auto
 vasadin.auto
 amedeo.auto
 avinya.auto
@@ -35,4 +35,3 @@ leonardo.auto
 akebosha.auto
 axion.auto
 grenzwert.auto
-linktour.auto

@@ -27,7 +27,6 @@ bigdata.select
 blinkit.select
 byte.select
 cellsound.select
-coach.select
 dolos.select
 doohickey.select
 ellipsis.select
@@ -39,7 +38,6 @@ lunar.select
 lunarsite.select
 lunarsky.select
 man88.select
-news.select
 novara.select
 odyssey.select
 optimalpick.select
@@ -55,20 +53,22 @@ thrive.select
 vini.select
 ayojon.select
 briefly.select
-culturai.select
-datasets.select
+coach.select
 fixnext.select
 friend98.select
 futemax.select
 headsup.select
 insync.select
-mlanime.select
 mylittletoyota.select
+news.select
 plutus.select
-pokemon.select
 upside.select
+culturai.select
+datasets.select
 messageinabottle.select
+mlanime.select
 molly.select
+pokemon.select
 rune.select
 spectra.select
 thishurtyougave.select
@@ -78,7 +78,6 @@ boilerplate.select
 budgetbuddy.select
 cdwqprimetest.select
 coordinate.select
-database.select
 electio.select
 gogo.select
 kinetix.select
@@ -87,5 +86,4 @@ moodytunes.select
 ratio.select
 realestate.select
 steward.select
-verdict.select
 yolo.select
