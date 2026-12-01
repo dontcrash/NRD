@@ -1,5 +1,5 @@
-ligentia.hosting
 rpc.hosting
+verda.hosting
 cnic-monitoring.hosting
 cnic-probe-aws-asia-tokyo-live-1794959704.hosting
 cnic-probe-aws-asia-tokyo-live-1794961504.hosting
@@ -22,6 +22,7 @@ cnic-probe-aws-oceania-sydney-live-1794877504.hosting
 cnic-probe-aws-oceania-sydney-live-1794961804.hosting
 goai.hosting
 jolt.hosting
+ligentia.hosting
 local.hosting
 vasadin.hosting
 earth.hosting

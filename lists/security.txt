@@ -1,13 +1,12 @@
-a1.security
 robot.security
 virtue.security
+a1.security
 artemis.security
 cnic-monitoring.security
 defenx.security
 ordinary.security
 silmaril.security
 swarm.security
-tencent.security
 unity.security
 veto.security
 bee.security
@@ -15,6 +14,7 @@ clean.security
 guardio.security
 huskeys.security
 noble.security
+tencent.security
 area.security
 asterix.security
 control.security
