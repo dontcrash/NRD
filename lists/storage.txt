@@ -1,12 +1,12 @@
 i.storage
 kennards.storage
 vessel.storage
-si.storage
 vasadin.storage
 anthropic.storage
 claude.storage
 cnic-monitoring.storage
 hatch.storage
+si.storage
 agent.storage
 cairn.storage
 context.storage
@@ -14,6 +14,5 @@ durable.storage
 limitless.storage
 whisper.storage
 730.storage
-ceph.storage
 decatur.storage
 decentralized.storage
