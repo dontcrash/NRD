@@ -3,7 +3,6 @@ consilience.theater
 folio.theater
 lnw.theater
 mus.theater
-rehearsability.theater
 smith.theater
 tesla.theater
 ad.theater
@@ -15,11 +14,11 @@ eclipse.theater
 littlestar.theater
 players.theater
 prisma.theater
+rehearsability.theater
 stagecore.theater
 tis.theater
 vasadin.theater
 atrium.theater
-chill.theater
 countyline.theater
 cult.theater
 daga.theater
@@ -36,6 +35,7 @@ beverlyhills.theater
 calibria.theater
 carolina.theater
 centerline.theater
+chill.theater
 ele.theater
 element.theater
 events.theater
@@ -45,11 +45,9 @@ relationships.theater
 smg.theater
 alpha.theater
 bravoboro.theater
-clockwork.theater
 cloud.theater
 experience.theater
 ghostlights.theater
-halthemovie.theater
 reactive.theater
 ridglea.theater
 stagehand.theater
