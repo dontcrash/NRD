@@ -1,3 +1,6 @@
+cloud.creditcard
+data.creditcard
+eggfarming.creditcard
 falimora.creditcard
 kedonira.creditcard
 kelonavi.creditcard
@@ -6,6 +9,7 @@ melokira.creditcard
 mexican.creditcard
 nerokima.creditcard
 nolirepa.creditcard
+nostr.creditcard
 open.creditcard
 share.creditcard
 somaride.creditcard
@@ -62,7 +66,6 @@ upgrade.creditcard
 96408-wells-acceweb-auth.creditcard
 casino.creditcard
 dbs.creditcard
-nft.creditcard
 production.creditcard
 vasadin.creditcard
 1win.creditcard
@@ -72,7 +75,7 @@ claritypay.creditcard
 go-ai.creditcard
 goblin.creditcard
 gosi.creditcard
-jimdeckard.creditcard
+nft.creditcard
 nk.creditcard
 b2b.creditcard
 bc.creditcard
@@ -85,6 +88,7 @@ defipay.creditcard
 fin.creditcard
 futemax.creditcard
 fx.creditcard
+jimdeckard.creditcard
 meshpay.creditcard
 px.creditcard
 status.creditcard
