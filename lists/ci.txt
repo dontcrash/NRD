@@ -2,12 +2,10 @@ abidjanfacile.ci
 adfs.gouv.ci
 allbrewcoffee.ci
 allopro.ci
-alsaqar-transport.ci
 ande.ci
 assistant.ci
 basket.ci
 beam.ci
-betfree.ci
 bigobeats.ci
 braincom.ci
 cabinet-amdagro.ci
@@ -20,7 +18,6 @@ djae.ci
 drama-suite.ci
 feteenscene.ci
 gogba.ci
-ics-aero.ci
 idweb.gouv.ci
 intel.ci
 isrc.ci
@@ -40,6 +37,8 @@ ugotuje.ci
 wffcotedivoire.ci
 818.ci
 aligned.ci
+alsaqar-transport.ci
+betfree.ci
 bonberger.ci
 buildkite.ci
 cielouvert-construction.ci
@@ -47,6 +46,7 @@ civfoot.ci
 container.ci
 generate.ci
 hub225.ci
+ics-aero.ci
 imexcom.ci
 ivoirefc.ci
 joys.ci
@@ -54,12 +54,10 @@ lannow.ci
 proviconsulting.ci
 rdap.ci
 resilys.ci
-shapshap.ci
 techlium.ci
 tekkenivoire.ci
 testing.ci
 vespuc.ci
-vonazo.ci
 warp.ci
 weddin.ci
 yeelie.ci
@@ -75,12 +73,14 @@ kazele.ci
 loba.ci
 madnix.co.ci
 microzone.ci
+shapshap.ci
 shopvoid.ci
 sicae.ci
 siconex.ci
 sigat.ci
 srmy.ci
 toutvabienconsulting.ci
+vonazo.ci
 yucars.ci
 163.ci
 500.ci
@@ -120,7 +120,6 @@ speedauto.ci
 speedtest.ci
 tamaison.ci
 tcheho.ci
-terracota.ci
 tribune.ci
 united.ci
 vrd.ci
@@ -140,13 +139,11 @@ beer.ci
 can.ci
 coins.ci
 ctech.ci
-dabaliexpress.ci
 daily.ci
 day.ci
 dex.ci
 diamond.ci
 dja-immobilier.ci
-djassaa.ci
 domainname.ci
 dots.ci
 download.ci
@@ -165,7 +162,6 @@ harmony.ci
 house.ci
 igedis.ci
 injsabidjan.ci
-kedmart.ci
 key.ci
 kid.ci
 kinko.ci
@@ -193,7 +189,6 @@ risk.ci
 robo.ci
 room.ci
 say.ci
-scar.ci
 secofi.ci
 secure.ci
 self.ci
@@ -206,6 +201,7 @@ sopie.ci
 support.ci
 swap.ci
 tera.ci
+terracota.ci
 themisena.ci
 timebox.ci
 tmsi.ci
