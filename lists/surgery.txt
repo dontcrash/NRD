@@ -1,4 +1,3 @@
-approach.surgery
 contours.surgery
 deeplift.surgery
 deepneck.surgery
@@ -13,6 +12,7 @@ heart.surgery
 nose.surgery
 tele.surgery
 texashair.surgery
+approach.surgery
 koreacosmetic.surgery
 texascenterfor.surgery
 vasadin.surgery
@@ -25,5 +25,4 @@ aboutplastic.surgery
 besure.surgery
 drx.surgery
 helpinghands.surgery
-lobo.surgery
 sabaev.surgery
