@@ -1,6 +1,7 @@
-gpustack.hosting
 peebles.hosting
+shiny.hosting
 techcare.hosting
+totara.hosting
 ukfast.hosting
 adultweb.hosting
 affordableweb.hosting
@@ -13,8 +14,8 @@ cheapestwebsite.hosting
 dedicatedweb.hosting
 ecommerceweb.hosting
 freewordpress.hosting
+gpustack.hosting
 inexpensiveweb.hosting
-like.hosting
 minecraftserver.hosting
 nodejs.hosting
 resellerweb.hosting
@@ -25,11 +26,11 @@ unlimitedweb.hosting
 vmware.hosting
 windowsvps.hosting
 windowsweb.hosting
+like.hosting
 telegram.hosting
 verda.hosting
 jolt.hosting
 ligentia.hosting
-local.hosting
 rpc.hosting
 vasadin.hosting
 cnic-monitoring.hosting
@@ -53,3 +54,4 @@ cnic-probe-aws-north-america-vir-live-1794963604.hosting
 cnic-probe-aws-oceania-sydney-live-1794877504.hosting
 cnic-probe-aws-oceania-sydney-live-1794961804.hosting
 goai.hosting
+local.hosting

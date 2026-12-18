@@ -4,8 +4,6 @@ cert.new
 factory.new
 glean.new
 helios.new
-lane.new
-lanes.new
 lang.new
 marker.new
 momo.new
@@ -19,6 +17,8 @@ change.new
 founder.new
 founders.new
 gift.new
+lane.new
+lanes.new
 main.new
 momentum.new
 noodle.new
@@ -31,7 +31,6 @@ cora.new
 dreamy.new
 happy.new
 jotform.new
-magick.new
 masque.new
 rust.new
 topvip.new
@@ -42,6 +41,7 @@ co.new
 frontier.new
 hp.new
 legal.new
+magick.new
 operator.new
 p31.new
 push.new
