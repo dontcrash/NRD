@@ -1,6 +1,4 @@
-peebles.hosting
 shiny.hosting
-techcare.hosting
 totara.hosting
 ukfast.hosting
 adultweb.hosting
@@ -18,10 +16,12 @@ gpustack.hosting
 inexpensiveweb.hosting
 minecraftserver.hosting
 nodejs.hosting
+peebles.hosting
 resellerweb.hosting
 sanden.hosting
 soc.hosting
 svn.hosting
+techcare.hosting
 unlimitedweb.hosting
 vmware.hosting
 windowsvps.hosting
@@ -32,7 +32,6 @@ verda.hosting
 jolt.hosting
 ligentia.hosting
 rpc.hosting
-vasadin.hosting
 cnic-monitoring.hosting
 cnic-probe-aws-asia-tokyo-live-1794959704.hosting
 cnic-probe-aws-asia-tokyo-live-1794961504.hosting
@@ -55,3 +54,4 @@ cnic-probe-aws-oceania-sydney-live-1794877504.hosting
 cnic-probe-aws-oceania-sydney-live-1794961804.hosting
 goai.hosting
 local.hosting
+vasadin.hosting
