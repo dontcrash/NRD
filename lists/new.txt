@@ -6,7 +6,6 @@ factory.new
 glean.new
 grow.new
 hackathons.new
-lang.new
 momo.new
 sdlc.new
 shp.new
@@ -19,6 +18,7 @@ founders.new
 helios.new
 lane.new
 lanes.new
+lang.new
 marker.new
 mosa.new
 noodle.new
@@ -40,11 +40,8 @@ happy.new
 jotform.new
 magick.new
 masque.new
-operator.new
-p31.new
 swarms.new
 topvip.new
-u31.new
 77plus.new
 all.new
 brave.new
@@ -55,15 +52,15 @@ foundry.new
 hp.new
 legal.new
 luv.new
-no.new
 ontology.new
 opendoor.new
-pod.new
+operator.new
+p31.new
 push.new
 secret.new
 signup.new
 skill.new
 synthe.new
 teddy.new
-teleport.new
+u31.new
 vasadin.new
