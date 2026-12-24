@@ -1,10 +1,12 @@
 cc.security
 clark.security
+e2e.security
 gasket.security
 pace.security
 redteamsentinel.security
 reputation.security
 rili.security
+verifiable.security
 x2.security
 aareon.security
 aiarena.security
@@ -16,7 +18,6 @@ fynd.security
 lsi.security
 morion.security
 pqc.security
-seek.security
 x.security
 zeta.security
 binary.security
@@ -24,12 +25,12 @@ durin.security
 helium.security
 hoplite.security
 pack.security
-surveyor.security
+seek.security
 robot.security
-virtue.security
+surveyor.security
 a1.security
 artemis.security
-defenx.security
 silmaril.security
 swarm.security
 unity.security
+virtue.security
