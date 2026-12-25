@@ -2,10 +2,12 @@ benchmarks.new
 calculator.new
 competition.new
 competitions.new
+gacor77.new
 grow.new
 hackathons.new
 indent.new
 protect.new
+rebrand.new
 room.new
 saga.new
 zuck.new
@@ -15,8 +17,6 @@ cert.new
 factory.new
 glean.new
 helios.new
-lane.new
-lanes.new
 lang.new
 marker.new
 momo.new
@@ -30,6 +30,8 @@ change.new
 founder.new
 founders.new
 gift.new
+lane.new
+lanes.new
 main.new
 momentum.new
 noodle.new
@@ -42,7 +44,6 @@ cora.new
 dreamy.new
 happy.new
 jotform.new
-magick.new
 masque.new
 rust.new
 topvip.new
@@ -50,13 +51,10 @@ topvip.new
 all.new
 brave.new
 co.new
-foundry.new
 frontier.new
 hp.new
 legal.new
-luv.new
-ontology.new
-opendoor.new
+magick.new
 operator.new
 p31.new
 push.new
