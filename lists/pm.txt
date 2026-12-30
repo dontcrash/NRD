@@ -3,11 +3,10 @@
 agility.pm
 cfa.pm
 graf.pm
-its5oclock.pm
 matter.pm
 mindfully.pm
 phm.pm
-plex.pm
+rev.pm
 172.pm
 359.pm
 624.pm
@@ -18,9 +17,11 @@ dots.pm
 esports.pm
 gcg.pm
 gmg.pm
+its5oclock.pm
 junk.pm
 memento.pm
 off.pm
+plex.pm
 reef.pm
 skap.pm
 video.pm
@@ -36,7 +37,6 @@ gag.pm
 howto.pm
 idea.pm
 ludo.pm
-lupa.pm
 night.pm
 nova.pm
 octopus.pm
@@ -54,3 +54,4 @@ bitsby.pm
 dead.pm
 dellanna.pm
 gallic.pm
+lupa.pm
